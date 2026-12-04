@@ -19,8 +19,9 @@
 | [**Portfolio XP**](https://github.com/Benjamingllm/Portfolio) | Mon portfolio sous la forme d'un bureau Windows XP, avec un gestionnaire de fenêtres fait main | Vue 3 · Pinia |
 | [**AnimalMerge**](https://github.com/Benjamingllm/AnimalMerge) | Jeu de fusion d'animaux avec un vrai moteur physique 2D | Python · pygame-ce · pymunk |
 | [**Tanaverse**](https://github.com/Benjamingllm/Tanaverse) | Site vitrine one-page d'une startup fictive | Next.js · Tailwind CSS |
-| [**Projet_jeux_db**](https://github.com/Benjamingllm/Projet_jeux_db) | RPG au tour par tour en terminal, données dans MongoDB | Python · MongoDB |
+| [**Projet_jeux_db_v1**](https://github.com/Benjamingllm/Projet_jeux_db) | RPG au tour par tour en terminal, données dans MongoDB | Python · MongoDB |
 | [**TanaSync**](https://github.com/nicolasfno/TanaSync) | Projet de groupe, Appli RH : congés, planning, fiches de paie | Django |
+| [**Projet_jeux_db_v2**](https://github.com/Benjamingllm/jeux_db_v2) |Mon RPG tour par tour en terminal mais en plus évolué, refait d'une base vide fraiche, données dans MongoDB | Python · MongoDB |
 
 ### 📫 Me contacter
 
