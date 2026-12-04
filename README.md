@@ -25,7 +25,7 @@
 
 ### 📫 Me contacter
 
-- ✉️ [contact@benjiguillaume.fr](mailto:contact@benjiguillaume.fr)
+- ✉️ [benjamin@benjiguillaume.fr](mailto:contact@benjiguillaume.fr)
 - 💼 [LinkedIn](https://www.linkedin.com/in/benjamin-guillaume-51641338b/)
 
 En dehors du code : jeux vidéo et musculation 🎮🏋️
