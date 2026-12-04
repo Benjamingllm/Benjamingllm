@@ -20,7 +20,7 @@
 | [**AnimalMerge**](https://github.com/Benjamingllm/AnimalMerge) | Jeu de fusion d'animaux avec un vrai moteur physique 2D | Python · pygame-ce · pymunk |
 | [**Tanaverse**](https://github.com/Benjamingllm/Tanaverse) | Site vitrine one-page d'une startup fictive | Next.js · Tailwind CSS |
 | [**Projet_jeux_db**](https://github.com/Benjamingllm/Projet_jeux_db) | RPG au tour par tour en terminal, données dans MongoDB | Python · MongoDB |
-| **TanaSync** *(privé, projet de groupe)* | Appli RH : congés, planning, fiches de paie | Django |
+| [**TanaSync**] (https://github.com/nicolasfno/TanaSync) | Projet de groupe, Appli RH : congés, planning, fiches de paie | Django |
 
 ### 📫 Me contacter
 
