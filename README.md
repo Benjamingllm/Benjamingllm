@@ -28,4 +28,4 @@
 - ✉️ [benjamin@benjiguillaume.fr](mailto:contact@benjiguillaume.fr)
 - 💼 [LinkedIn](https://www.linkedin.com/in/benjamin-guillaume-51641338b/)
 
-En dehors du code : jeux vidéo et musculation 🎮🏋️
+En dehors du code : jeux vidéo, sports mécaniques et musculation 🎮🏋️
